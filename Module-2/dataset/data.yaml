@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['head', 'helmet', 'person']
+
+roboflow:
+  workspace: michael-dale-palaca
+  project: hard-hat-detection-62dxm
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/michael-dale-palaca/hard-hat-detection-62dxm/dataset/1

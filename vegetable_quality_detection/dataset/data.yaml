@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names: ['healthy carrot', 'healthy potato', 'healthy tomato', 'rotten carrot', 'rotten potato', 'rotten tomato']
+
+roboflow:
+  workspace: final-year-project-lzafa
+  project: vegetable-quality-detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/final-year-project-lzafa/vegetable-quality-detection/dataset/1

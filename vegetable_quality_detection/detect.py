@@ -4,7 +4,7 @@ from ultralytics import YOLO
 model = YOLO("models/best.pt")
 
 # Path of the image to test
-image_path = "test_images/potato.png"
+image_path = "test_images/potato.jpg"
 
 # Perform prediction
 results = model.predict(
